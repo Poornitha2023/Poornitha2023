@@ -137,6 +137,23 @@ I enjoy developing practical applications, solving programming challenges, and e
 ---
 
 <!-- ====================================================== -->
+<!--                RECOMMENDATION LETTER                   -->
+<!-- ====================================================== -->
+
+<h2 align="center">📜 Recommendation Letter</h2>
+
+<div align="center">
+
+<a href="./recommendation_letter_nit_goa.pdf" target="_blank">
+<img src="https://img.shields.io/badge/View_Recommendation_Letter-PDF-764BA2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Recommendation Letter"/>
+</a>
+
+</div>
+
+---
+
+
+<!-- ====================================================== -->
 <!--                       PROJECTS                         -->
 <!-- ====================================================== -->
 
