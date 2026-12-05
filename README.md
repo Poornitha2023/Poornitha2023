@@ -256,29 +256,34 @@ A machine learning project that groups customers according to purchasing behavio
 <!--                   GITHUB ANALYTICS                     -->
 <!-- ====================================================== -->
 
+<!-- ================= GITHUB ANALYTICS ================= -->
+
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
 <a href="https://github.com/Poornitha2023">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Poornitha2023&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Stats"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api?username=Poornitha2023&show_icons=true&theme=tokyonight&hide_border=true"
+alt="GitHub Stats"/>
 </a>
 
 <a href="https://github.com/Poornitha2023">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poornitha2023&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top Languages"/>
+<img width="49%"
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=Poornitha2023&layout=compact&theme=tokyonight&hide_border=true"
+alt="Top Languages"/>
 </a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Poornitha2023&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Poornitha2023&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph"/>
+<img width="75%"
+src="https://streak-stats.demolab.com?user=Poornitha2023&theme=tokyonight&hide_border=true"
+alt="GitHub Streak"/>
 
 </div>
 
 ---
+
 
 <!-- ====================================================== -->
 <!--                  CONTRIBUTION SNAKE                    -->
