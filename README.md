@@ -237,11 +237,11 @@ A machine learning project that groups customers according to purchasing behavio
 <p align="center">
 
 <a href="https://leetcode.com/u/Poornitha2023/">
-<img src="https://img.shields.io/badge/LeetCode-450%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+<img src="https://img.shields.io/badge/LeetCode-600%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 
 <a href="https://www.codechef.com/users/poornitha500">
-<img src="https://img.shields.io/badge/CodeChef-400%2B%20Problems-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+<img src="https://img.shields.io/badge/CodeChef-450%2B%20Problems-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
 </a>
 
 <a href="https://www.hackerrank.com/profile/ypoornitha">
