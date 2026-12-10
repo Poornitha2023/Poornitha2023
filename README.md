@@ -267,7 +267,7 @@ alt="LeetCode"/>
 alt="CodeChef"/>
 </a>
 
-<a href="https://codeforces.com/profile/REPLACE_WITH_YOUR_HANDLE">
+<a href="https://codeforces.com/profile/ypoornitha">
 <img id="codeforces-badge"
 src="https://img.shields.io/badge/Codeforces-Loading-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"
 alt="Codeforces"/>
