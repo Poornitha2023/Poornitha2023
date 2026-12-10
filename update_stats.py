@@ -52,9 +52,15 @@ def get_leetcode_count(username):
 
 
 # Get Codeforces solved problems
+
 def get_codeforces_count(handle):
 
     url = "https://codeforces.com/api/user.status"
+
+    handle = handle.strip()
+
+    if "codeforces.com/profile/" in handle:
+        handle = handle.rstrip("/").split("/")[-1]
 
     solved = set()
     start = 1
@@ -69,17 +75,27 @@ def get_codeforces_count(handle):
                 "from": start,
                 "count": batch_size
             },
+            headers={
+                "User-Agent": "Mozilla/5.0"
+            },
             timeout=30
         )
 
-        response.raise_for_status()
+        if response.status_code != 200:
+            raise ValueError(
+                f"Codeforces error {response.status_code}: "
+                f"{response.text[:500]}"
+            )
 
         data = response.json()
 
-        if data["status"] != "OK":
-            raise ValueError("Codeforces API error")
+        if data.get("status") != "OK":
+            raise ValueError(
+                "Codeforces API error: " +
+                data.get("comment", "Unknown error")
+            )
 
-        submissions = data["result"]
+        submissions = data.get("result", [])
 
         for submission in submissions:
 
@@ -100,6 +116,7 @@ def get_codeforces_count(handle):
         start += batch_size
 
     return len(solved)
+
 
 
 # Create badges
