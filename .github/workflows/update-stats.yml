@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-problem-counts
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -33,7 +37,7 @@ jobs:
           CODEFORCES_HANDLE: ${{ secrets.CODEFORCES_HANDLE }}
         run: python update_stats.py
 
-      - name: Update README
+      - name: Commit and push README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -42,6 +46,11 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "Update problem counts"
-            git pull --rebase origin main
+
+            git fetch origin main
+            git rebase origin/main
+
             git push origin HEAD:main
+          else
+            echo "README is already up to date"
           fi
