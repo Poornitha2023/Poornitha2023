@@ -245,29 +245,43 @@ A machine learning project that groups customers according to purchasing behavio
 
 ---
 
+
 <!-- ====================================================== -->
 <!--                   PROBLEM SOLVING                      -->
 <!-- ====================================================== -->
 
 <h2 align="center">🧠 Problem Solving</h2>
 
+<!-- PROBLEM-SOLVING-START -->
+
 <p align="center">
 
 <a href="https://leetcode.com/u/Poornitha2023/">
-<img src="https://img.shields.io/badge/LeetCode-600%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+<img id="leetcode-badge"
+src="https://img.shields.io/badge/LeetCode-Loading-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+alt="LeetCode"/>
 </a>
 
 <a href="https://www.codechef.com/users/poornitha500">
-<img src="https://img.shields.io/badge/CodeChef-450%2B%20Problems-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+<img src="https://img.shields.io/badge/CodeChef-450%2B%20Problems-5B4638?style=for-the-badge&logo=codechef&logoColor=white"
+alt="CodeChef"/>
+</a>
+
+<a href="https://codeforces.com/profile/REPLACE_WITH_YOUR_HANDLE">
+<img id="codeforces-badge"
+src="https://img.shields.io/badge/Codeforces-Loading-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"
+alt="Codeforces"/>
 </a>
 
 <a href="https://www.hackerrank.com/profile/ypoornitha">
-<img src="https://img.shields.io/badge/HackerRank-Problem%20Solving-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+<img src="https://img.shields.io/badge/HackerRank-Problem%20Solving-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"
+alt="HackerRank"/>
 </a>
 
 </p>
 
----
+<!-- PROBLEM-SOLVING-END -->
+
 
 <!-- ====================================================== -->
 <!--                   GITHUB ANALYTICS                     -->
