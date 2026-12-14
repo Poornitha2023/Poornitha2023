@@ -26,6 +26,9 @@
 <a href="https://github.com/Poornitha2023">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+<a href="https://poornitha-portfolio.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-764BA2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
 
 </div>
 
@@ -66,6 +69,23 @@ I enjoy developing practical applications, solving programming challenges, and e
 </td>
 </tr>
 </table>
+
+---
+---
+
+<!-- ====================================================== -->
+<!--                    PERSONAL PORTFOLIO                  -->
+<!-- ====================================================== -->
+
+<h2 align="center">🌐 Personal Portfolio</h2>
+
+<div align="center">
+
+<a href="https://poornitha-portfolio.vercel.app/" target="_blank">
+<img src="https://img.shields.io/badge/Explore_My_Portfolio-Visit_Website-00C9A7?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio"/>
+</a>
+
+</div>
 
 ---
 
